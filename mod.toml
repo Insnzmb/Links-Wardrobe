@@ -1,0 +1,14 @@
+#:schema https://longshot.magicbean.dev/schemas/mod.schema.json
+# Release metadata. This repository provides player-local generation installers,
+# not a ready-to-run game asset or ExeFS payload in the git tree.
+id = "insnzmb/links-wardrobe"
+name = "Link's Wardrobe"
+author = "Zombie"
+version = "0.1.0"
+description = "A native Wardrobe pause menu with 151 independent RGB material controls and isolated model previews. Use the matching installer ZIP on Releases; game-dependent resources are generated locally from your own game."
+longDescription = "README.md"
+permissions = ["exefs"]
+dependencies = ["longshot >= 4.2.0"]
+
+[game]
+builds = ["e0f3ccfaf50065ae4ea01eb5aeb13b1a45da3348"]
